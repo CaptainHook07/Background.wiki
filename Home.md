@@ -1,0 +1,1 @@
+![Background](https://media.discordapp.net/attachments/1012751171460530206/1261588723485900851/anime-girl-synthwave-city-digital-art-8k-wallpaper-uhdpaper.com-2930j.jpg?ex=66a9eb0e&is=66a8998e&hm=9652fc89c8fa00f26801ed1520d76df0305eab7e332e193e653697c79b315a19&=&format=webp&width=952&height=536)
